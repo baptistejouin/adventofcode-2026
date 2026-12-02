@@ -1,0 +1,16 @@
+# Compiled binaries
+*/main
+*.o
+*.out
+a.out
+
+# Puzzle inputs (Advent of Code asks not to share them)
+input.txt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local Claude Code config
+CLAUDE.md
