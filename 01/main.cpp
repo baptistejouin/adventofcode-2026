@@ -56,6 +56,8 @@ int main() {
   std::partial_sort(
       result_vect.begin(), result_vect.begin() + sort_k, result_vect.end(),
       [](const std::pair<int, int> &a, const std::pair<int, int> &b) {
+        // the comparator function, just invert this to '<' to find the most
+        // "uncommon" (part2)
         return a.second > b.second;
       });
 
