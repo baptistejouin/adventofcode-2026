@@ -3,6 +3,7 @@
 *.o
 *.out
 a.out
+*.dSYM/
 
 # Puzzle inputs (Advent of Code asks not to share them)
 input.txt
